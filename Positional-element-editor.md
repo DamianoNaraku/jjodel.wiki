@@ -19,7 +19,7 @@ needs some additional explaination.
 
 * **vertexSize: Size** is the size in zoom-indipendent graph coordinates of the vertex holding this layout element.
 * **graphSize: Size** is the size in pixels of the entire graph environment as an html node. Will change while resizing the window or the toolbars.
-* documentSize: is the size in pixel of the document node.
+* **documentSize: Size** is the size in pixel of the document node.
 
 Those variables should never be modified directly, to modify the use the `this.set`_VariableName_ functions _(eg: setAbsoluteGPosX(3); or setAbsoluteGPos(x, y));_
 Once one of those function is called, everyone of those built-in variables are updated to be coherent with the latest change.
