@@ -1,7 +1,7 @@
 User made positional element's rules could throw exceptions if the code is complex and not well tested, this page explains what happens in that case.
 
 Positional rules have a incomplete transactional behaviour:
-*  html changes are transactional only if made by the planned ways (export rule) and not if done by native javascript code.
+*  html changes are transactional if made by using provided methods and rules, such as the export rule, not if done by native javascript code.
 *  model data changes are transactional only if made through "this.model" built-in variabile.
 
 how it works in detail:
