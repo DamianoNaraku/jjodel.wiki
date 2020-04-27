@@ -31,7 +31,6 @@ for example setAbsoluteGPosX() will indirectly change the values of "relativePos
 Nerd detail (safe to skip)
 
 > If you are planning to mix the built-in functions with native javascript code to read and modify the position directly (really bad practice), note that built-in functions will buffer the changes and modify the html at the end of the rule execution. Native js code will read position and sizes as if the provided functions did nothing, but size and position will be overwritten once the script ends.
-
 > for example:
 > 
 > _ console.log(this.width) // let's say it prints "300"_
