@@ -16,6 +16,9 @@ The function must have the following properties:
 * Must return a boolean.
 The following is an example signature in typescript `(elem: ModelPiece, index: number, list: ModelPiece[]) => boolean;`
 
+## Inerhitance displaying
+Inherited features are displayed by default for M1-objects and hidden by default for M2-objects.
+This behaviour can be changed by setting a boolean string inside the optional attribute `inheritance`
 
 ## Shortcuts
 `ChildContainer` is an alias for `ChildrenContainer`
