@@ -1,5 +1,3 @@
-# Displaying and filter features inside a vertex.
-
 ## ChildrenContainer
 By adding the class `ChildrenContainer` to an html element inside the style editor, that element will become a container for the root node of his childrens who fulfill the filtering conditions, inserted inside reserved attributes.
 ## Basic filtering attributes
