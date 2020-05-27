@@ -24,3 +24,6 @@ This behaviour can be changed by setting a boolean string inside the optional at
 `ChildContainer` is an alias for `ChildrenContainer`
 `AttributeContainer` is a shortcut of `ChildrenContainer` with `attributes` set to true, and all other basic filtering attributes set to false.
 Same goes for all other children types.
+
+## Known bugs
+Annotations and parameter filtering are not supported yet.
