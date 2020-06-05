@@ -22,14 +22,10 @@ This behaviour can be changed by setting a boolean string inside the optional at
 
 ## Shadowed variables displaying
 Homonimous variables shadowed by subclassing are ruled by the attribute `shadowed`.
-
 The attribute support `true, false, null` values.
-
-If is true, only shadowed features will pass the filter.
-
-If is false (defeault), only non-shadowed features will pass the filter.
-
-If is null, any feature will pass the filter.
+* If is true, only shadowed features will pass the filter.
+* If is false (defeault), only non-shadowed features will pass the filter.
+* If is null, any feature will pass the filter.
 
 ## Shortcuts
 `ChildContainer` is an alias for `ChildrenContainer`
