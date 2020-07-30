@@ -2,7 +2,7 @@
 By adding the class `ChildrenContainer` to an html element inside the style editor, that element will become a container for the root node of his childrens who fulfill the filtering conditions, inserted inside reserved attributes.
 ## Basic filtering attributes
 `attributes`, `references`, `operations`, `parameters`, `literals`, `annotations` are reserved attributes that determine whether or not children of that type are displayed.
-Valid values are listed here: [String to Boolean conventions](https://github.com/DamianoNaraku/jjodel/wiki/Boolean-conventions)
+Valid values are listed here: [Boolean conventions](https://github.com/DamianoNaraku/jjodel/wiki/String-to-Boolean-conventions)
 The default value if the attribute is empty, non-existant, or with invalid value is "true".
 
 ## Custom filtering
