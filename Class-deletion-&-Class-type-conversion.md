@@ -5,6 +5,7 @@ Subclasses of the removed class will extend his superclasses if he does have sup
 The class usages will be converted to convert all of his usages, to his "closest" subclass or superclass.
 
 2) When the user explicitely convert a single M1-class, or tells to convert all M1-instances of a M2-class to a new classType.
+For example converting all "Date" instances to "DateTime" instances, adding a "time" attribute to all of them without changing the "Date" class.
 
 ## Defining "closest"
 If "closest" is not explicitly defined by the user, it is computed with the following criteria.
