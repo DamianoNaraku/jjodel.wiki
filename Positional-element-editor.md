@@ -53,7 +53,7 @@ Nerd detail (safe to skip)
 
 ## How relative target works.
 If the rule holds a "Rel. target selector" input field, that field will be evaluated as an expression that should return a css selector string.
-eg: `"div.attribute"`, or more complex like `"div." + this.getChildrenReferenceSelector(0) + ":not([someattribute='3']"` to get a selector for the first reference feature inside the current context's model (assuming your are inserting that layoutable rule is placed inside the html linked to a Class, check ["Linking model and html"](https://github.com/DamianoNaraku/jjodel/wiki/Linking-model-and-html) if it's not clear)
+eg: `"div.attribute"`, or more complex like `"div." + this.model.getChildrenReferenceSelector(0) + ":not([someattribute='3']"` to get a selector for the first reference feature inside the current context's model (assuming your are inserting that layoutable rule is placed inside the html linked to a Class, check ["Linking model and html"](https://github.com/DamianoNaraku/jjodel/wiki/Linking-model-and-html) if it's not clear)
 
 If that evaluation returns a valid selector, the environment will have a predefined variable "this.target".
 That variable is a evalContext with the same variables, functions and behaviour as the "this" root, but with positions relative to the first element matched by the selector.
