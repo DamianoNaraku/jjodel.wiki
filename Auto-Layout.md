@@ -6,6 +6,7 @@ It might be desired to disable the Grid usage for the duration of the simulation
 It starts off and without visible options, once enabled it will display a set of options:
 
 ![image-al-on](https://drive.google.com/uc?id=1QgLmQODrcRqRJGHZgi8sM2jhRkGy6JxQ)
+
 This feature relies on vis-network using his physic simulation parameters, [here is the documentation](https://visjs.github.io/vis-network/docs/network/physics.html)
 
 The layouting is dynamic and the user can interact with it by moving vertex as suggesting an optimal layouting.
