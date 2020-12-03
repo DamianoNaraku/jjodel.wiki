@@ -1,6 +1,6 @@
 The auto-layouting feature can be accessed on style editor while selecting a graph (click an empty spot on it)
 It might be desired to disable the Grid usage for the duration of the simulation.
-![image-al](https://univaq-my.sharepoint.com/:i:/g/personal/damiano_divincenzo_student_univaq_it/EbAwhXOdOtxAjmbvRUM7aHcBnsSqCVJB2dq4PrUkiHaKDw?e=eACTmS?raw=1)
+![image-al](https://drive.google.com/uc?id=1QgLmQODrcRqRJGHZgi8sM2jhRkGy6JxQ)
 It starts off and without visible options, once enabled it will display a set of options:
 ![image-al-on](https://univaq-my.sharepoint.com/personal/damiano_divincenzo_student_univaq_it/Documents/jodel/wiki%20images/al-on.png)
 This feature relies on vis-network using his physic simulation parameters, [here is the documentation](https://visjs.github.io/vis-network/docs/network/physics.html)
