@@ -10,7 +10,7 @@ Welcome to Jodel.
 # Where can i launch it?
 The application is publicly accessible at [this link.](https://damianonaraku.github.io/jjodel/dist/jjodel/)
 
-If you cant to run it locally, clone this repository and run the following commands with a terminal opened at project's root folder
+If you want to run it locally, clone this repository and run the following commands with a terminal opened at project's root folder
 
 `npm install`
 
