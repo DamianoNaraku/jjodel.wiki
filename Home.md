@@ -1,9 +1,18 @@
-Welcome jodel.
+# Welcome to Jodel.
+
+
 
 # What is jodel?
 [Jodel is a (meta)modeling platform.](./What-is-jodel)
 
+
+
 # How can i use it?
+The application is publicly accessible at [this link](https://damianonaraku.github.io/jjodel/dist/jjodel/)
+
+
+
+# How can i master it?
 [User guide](./User-guide-summary)
 
 [Public store server api](./Developer-guide-summary)
