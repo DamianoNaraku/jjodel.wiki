@@ -12,4 +12,5 @@ Welcome jodel.
 
 # Feedback, contact me, ask me anything
 Mail me at [damiano.divincenzo@student.univaq.it](mailto:damiano.divincenzo@student.univaq.it?subject=Jodel%20-%20)
+
 Bug report at [issues](https://github.com/DamianoNaraku/jjodel/issues/new) or [mail](mailto:damiano.divincenzo@student.univaq.it?subject=Jodel%20bug%20report%20-%20)
