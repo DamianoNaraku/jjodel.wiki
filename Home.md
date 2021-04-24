@@ -6,7 +6,7 @@ Welcome jodel.
 # How can i use it?
 [User guide](/User-guide-summary)
 
-[Public store server api](/Developer-guide-summary)
+[Public store server api](../Developer-guide-summary)
 
 [Dev guide](/Developer-guide-summary)
 
