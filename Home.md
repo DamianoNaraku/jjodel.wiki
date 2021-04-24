@@ -7,8 +7,16 @@ Welcome to Jodel.
 
 
 
-# How can i use it?
-The application is publicly accessible at [this link](https://damianonaraku.github.io/jjodel/dist/jjodel/)
+# Where can i launch it?
+The application is publicly accessible at [this link.](https://damianonaraku.github.io/jjodel/dist/jjodel/)
+
+If you cant to run it locally, clone this repository and run the following commands with a terminal opened at project's root folder
+
+`npm install`
+
+`ng serve`
+
+First install and serve will take a long time.
 
 
 
