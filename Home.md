@@ -1,12 +1,12 @@
 Welcome jodel.
 
 # What is jodel?
-[Jodel is a (meta)modeling platform.](linktodo)
+[Jodel is a (meta)modeling platform.](./What-is-jodel)
 
 # How can i use it?
-[User guide](/User-guide-summary)
+[User guide](./User-guide-summary)
 
-[Public store server api](../Developer-guide-summary)
+[Public store server api](./Developer-guide-summary)
 
 [Dev guide](/Developer-guide-summary)
 
