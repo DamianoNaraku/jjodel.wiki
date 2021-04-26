@@ -23,9 +23,9 @@ First install and serve will take a long time.
 # How can i master it?
 [User guide](./User-guide-summary)
 
-[Public store server api](./Developer-guide-summary)
+[Public store server api](./Store-server-api)
 
-[Dev guide](/Developer-guide-summary)
+[Dev guide](./Developer-guide-summary-client)
 
 # Feedback, contact me, ask me anything
 Mail me at [damiano.divincenzo@student.univaq.it](mailto:damiano.divincenzo@student.univaq.it?subject=Jodel%20-%20)
