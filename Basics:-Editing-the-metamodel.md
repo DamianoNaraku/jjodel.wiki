@@ -54,10 +54,7 @@ Through the [context-menu of a feature](https://github.com/DamianoNaraku/jjodel/
 ## Changing type to a feature
 This option is not yet present in context-menù, but there is a dropdown menù where you can choose the new type.
 ### For attributes (M2 only)
-Warning: if the class have M1-instances the values of that attribute on those instances might change to conform to the new type.\
-Changing from a number type to another will cause truncations or being subject to the min-max value limit of the type (byte has range from -128 to +127)\
-Changing to a string is always lossless, but changing from a string will attempt a parse.\
-Changing to a char will take the first character of the string representation of the current value.\
+Warning: if the class have M1-instances the values of that attribute on those instances might [change to conform to the new type](https://github.com/DamianoNaraku/jjodel/wiki/Coevolution).\
 ![attribute change type](https://raw.githubusercontent.com/DamianoNaraku/jodel-wiki/main/basics/m2/change-feature-type.jpg)
 ### For references (M2 only)
 For references is the same, but the options are filled with classes defined by the user instead of being static like the primitive type.\
