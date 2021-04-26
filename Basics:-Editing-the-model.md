@@ -37,22 +37,35 @@ Example 2: If an attribute is typed as `byte` and the user attempts to write the
 
 _A yellow warning message will be displayed every time an invalid user input is automatically fixed._
 
+#### Attribute upperbound
+If the attribute have multiple values, they can be inserted in **JSON array** notation.\
+IF an attribute is typed as **string** and have **upperbound = 2**, and the user tries to input the values `['first', 'second', 'third']` the resulting values will be `['first', 'second']` with `'third'` being dropped as it would exceed the upperbound.
+
+
+Be warned that attributes with **upperbound = 1** do not require JSON notation (nor quotes if is typed as **string**), and any input is treated as a **single** value, eventually auto-fixed with the rules previously described.
+
+
 
 ### Reference values
 To manage the values of a reference open the context-menù and go to `References`\
 ![editing m1 references](https://raw.githubusercontent.com/DamianoNaraku/jodel-wiki/main/basics/m1/ref-change-m1.jpg)\
 Since in the meta-model we put an upperbound of 3 to the relationship "house", but none is set yet, the menù will display 3 empty placeholders.
+
+
 You can initialize a relationship in the following ways:
 1. By clicking on one of the 3 slots currently labeled as `Empty`.
 2. By clicking on the button `Select first empty` (same as clicking the first `Empty`-labeled slot).
 3. By optionally entering an index in the input just above the slots on the left, and clicking `Select by index`.
+4. By clicking the button with at the right margin of the reference, this will behave like the `Select first empty` option of the context-menù
 
 Once a relationship is started you can confirm the target like you [set up an extend in m2](https://github.com/DamianoNaraku/jjodel/wiki/Basics:-Editing-the-metamodel#for-reference-in-m1-or-alternative-mode-for-m2)
 
+A reference pending for a target can be undone by pressing `ESC` or by clicking again on the arrow button at the right margin of the reference.
+
 _Since the number of the available relationship slots is related to the upperbound, it is impossible to exceed it._
 
-
 _If a reference have `-1` as upperbound (unlimited) and all displayed slots are filled, the `Select first empty` option will create a new empty slot and use it to host the value of the new reference._
+
 
 #### Changing a reference target
 Either by dragging the edge you 
