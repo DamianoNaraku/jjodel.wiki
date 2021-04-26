@@ -1,5 +1,6 @@
-# Tutorial video (todo reminder: upload)
-https://www.youtube.com/channel/UC7KRM7lwamXvezQVTM9DVMQ
+# Tutorial video
+[![Tutorial video](https://i9.ytimg.com/vi_webp/gyu2RspDmwQ/mqdefault.webp?time=1619440200000&sqp=CMjkmoQG&rs=AOn4CLDe1FusjDmlJ2EF6NyWyNxpGGY9ow)](https://youtu.be/gyu2RspDmwQ)\
+[Link](https://youtu.be/gyu2RspDmwQ)
 
 
 # Creating or importing a whole model
