@@ -1,5 +1,5 @@
-## Create from scratch
-https://www.youtube.com/channel/UC-yS5APoDClUn9ayUdYE-pw
+# Tutorial video (todo reminder: upload)
+https://www.youtube.com/channel/UC7KRM7lwamXvezQVTM9DVMQ
 
 
 # Creating or importing a whole model
