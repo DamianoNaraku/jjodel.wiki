@@ -1,5 +1,5 @@
 # Tutorial video
-[![Tutorial video](https://i9.ytimg.com/vi_webp/gyu2RspDmwQ/mqdefault.webp?time=1619440200000&sqp=CMjkmoQG&rs=AOn4CLDe1FusjDmlJ2EF6NyWyNxpGGY9ow)](https://youtu.be/gyu2RspDmwQ)\
+[![Tutorial video](https://img.youtube.com/vi/gyu2RspDmwQ/hqdefault.jpg)](https://youtu.be/gyu2RspDmwQ)\
 [Link](https://youtu.be/gyu2RspDmwQ)
 
 
