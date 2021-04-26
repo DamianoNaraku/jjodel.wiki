@@ -56,7 +56,7 @@ _If a reference have `-1` as upperbound (unlimited) and all displayed slots are 
 
 #### Changing a reference target
 Either by dragging the edge you 
-[change an extend relationship in m2](https://github.com/DamianoNaraku/jjodel/wiki/Basics:-Editing-the-metamodel#for-reference-in-m1-or-alternative-mode-for-m2) or like you [set the values of a m1-relationship from scratch](https://github.com/DamianoNaraku/jjodel/wiki/Basics%3A-Editing-the-model%2C-coevolutiont#reference-values) but selecting a non-`empty` slot with method _1._ or _3._
+[change an extend relationship in m2](https://github.com/DamianoNaraku/jjodel/wiki/Basics:-Editing-the-metamodel#for-reference-in-m1-or-alternative-mode-for-m2) or like you [set the values of a m1-relationship from scratch](https://github.com/DamianoNaraku/jjodel/wiki/Basics:-Editing-the-model,-coevolution#reference-values) but selecting a non-`empty` slot with method _1._ or _3._
 
 #### Removing a reference target
 Like you [delete an extend relationship](https://github.com/DamianoNaraku/jjodel/wiki/Basics:-Editing-the-metamodel#deleting-a-reference-value-or-a-extend-relationship) or by using the red "X" button next to the relationship slot in the context-menu.
