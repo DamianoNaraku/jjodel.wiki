@@ -49,7 +49,15 @@ You can initialize a relationship in the following ways:
 
 Once a relationship is started you can confirm the target like you [set up an extend in m2](https://github.com/DamianoNaraku/jjodel/wiki/Basics:-Editing-the-metamodel#for-reference-in-m1-or-alternative-mode-for-m2)
 
+_Since the number of the available relationship slots is related to the upperbound, it is impossible to exceed it._
+
+
+_If a reference have `-1` as upperbound (unlimited) and all displayed slots are filled, the `Select first empty` option will create a new empty slot and use it to host the value of the new reference._
+
 #### Changing a reference target
-either by drag like in m2 edge
-[set up an extend in m2](https://github.com/DamianoNaraku/jjodel/wiki/Basics:-Editing-the-metamodel#for-reference-in-m1-or-alternative-mode-for-m2)
+Either by dragging the edge you 
+[change an extend relationship in m2](https://github.com/DamianoNaraku/jjodel/wiki/Basics:-Editing-the-metamodel#for-reference-in-m1-or-alternative-mode-for-m2) or like you [set the values of a m1-relationship from scratch](https://github.com/DamianoNaraku/jjodel/wiki/Basics%3A-Editing-the-model%2C-coevolutiont#reference-values) but selecting a non-`empty` slot with method _1._ or _3._
+
+#### Removing a reference target
+Like you [delete an extend relationship](https://github.com/DamianoNaraku/jjodel/wiki/Basics:-Editing-the-metamodel#deleting-a-reference-value-or-a-extend-relationship) or by using the red "X" button next to the relationship slot in the context-menu.
 
