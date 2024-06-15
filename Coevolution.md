@@ -15,7 +15,7 @@ When an attribute definition is changed (like changing type in M2) the values of
 | ----------- | ----------- | --------- |
 | anything    | string      | The new value is the string representation of the old value |
 | anything    | char        | The new value is the first char of the string representation of the old value |
-| string      | number      | The new value is the first number found inside the string |
+| string      | number      | The new value is the first number found inside the string, then bound to the number type valid value range. |
 | decimal     | integer     | The value is truncated (round toward 0) and eventually over or undersized as in the transformation number -> number |
 | decimal_1   | decimal_2   | The value is undersized to the maximum valid value for decimal_2 if it was exceeding it and downsized to the mimimum valid value for decimal_2 if it was below the minumum value |
 | any other | any other | The value is transformed as if it becomes a string, then it is converted to the target type |
