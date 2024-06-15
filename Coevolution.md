@@ -4,7 +4,7 @@ When an attribute definition is changed (like changing type in M2) the values of
 ##### Type Legenda:
 
 | Type category | Primitive types        |
-| ------------- | ---------------------- |
+|:-------------:| ---------------------- |
 | integer       | byte, short, int, long |
 | decimal       | double, float          |
 | number        | integer, decimal       |
@@ -13,24 +13,24 @@ When an attribute definition is changed (like changing type in M2) the values of
 <table>
   <tr><th> From</th>        <th>To</th>          </th><th> Operation </th></th>
   </tr>
-<tr><td> anything     </td><td> string </td><td> The new value is the string representation of the old value </td></tr>
-<tr><td> anything     </td><td> char   </td><td> The new value is the first char of the string representation of the old value </td></tr>
-<tr><td> string       </td><td> number </td><td> The new value is the first number found inside the string, then bound to the number type valid value range </td></tr>
-<tr><td> decimal      </td><td> integer </td><td> The value is truncated (round toward 0), then bound to the new type valid value range </td></tr>
-<tr><td> number_1     </td><td> number_2 </td><td> The value is undersized to the maximum valid value for number_2 if it was exceeding it and downsized to the mimimum valid value for number_2 if it was below the minumum value </td></tr>
+<tr><td align="center"> anything     </td><td align="center"> string </td><td> The new value is the string representation of the old value </td></tr>
+<tr><td align="center"> anything     </td><td align="center"> char   </td><td> The new value is the first char of the string representation of the old value </td></tr>
+<tr><td align="center"> string       </td><td align="center"> number </td><td> The new value is the first number found inside the string, then bound to the number type valid value range </td></tr>
+<tr><td align="center"> decimal      </td><td align="center"> integer </td><td> The value is truncated (round toward 0), then bound to the new type valid value range </td></tr>
+<tr><td align="center"> number_1     </td><td align="center"> number_2 </td><td> The value is undersized to the maximum valid value for number_2 if it was exceeding it and downsized to the mimimum valid value for number_2 if it was below the minumum value </td></tr>
 <tr><td colspan="2" align="center" style="color: red;"> any other </td><td> The value is transformed as if it becomes a string, then it is converted to the target type </td></tr></table>
 
 ##### Number bound reminder:
-| Type  | Lower limit                | Upper limit                |
-| ----- | -------------------------- | -------------------------- |
-| byte  | -128                       | +127                       |
-| short | -32'768                    | +32'767                    |
-| int   | -2'147'483'648             | +2'147'483'647             | 
-| long  | -9'223'372'036'854'775'808 | +9'223'372'036'854'775'807 | 
+| Type      | Lower limit                | Upper limit                |
+|:---------:| -------------------------- | -------------------------- |
+| **byte**  | -128                       | +127                       |
+| **short** | -32'768                    | +32'767                    |
+| **int**   | -2'147'483'648             | +2'147'483'647             | 
+| **long**  | -9'223'372'036'854'775'808 | +9'223'372'036'854'775'807 | 
 
 ##### Default values
 When a type conversion is not possible at all (such as a string without numbers being converted to an int), the value is resetted to the default value.
-Default values are `true` for **boolean**, the empty string for **string**, 0 for any `numeric` type.
+Default values are `true` for **boolean**, the empty string for **string**, `0` for any **numeric** type.
 
 # References
 If the container class have M1-instances with references linked, those M1-links that are now invalid will be deleted.\
