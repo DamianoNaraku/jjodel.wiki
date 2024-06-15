@@ -18,7 +18,7 @@ When an attribute definition is changed (like changing type in M2) the values of
 <tr><td> string       </td><td> number </td><td> The new value is the first number found inside the string, then bound to the number type valid value range </td></tr>
 <tr><td> decimal      </td><td> integer </td><td> The value is truncated (round toward 0), then bound to the new type valid value range </td></tr>
 <tr><td> number_1     </td><td> number_2 </td><td> The value is undersized to the maximum valid value for number_2 if it was exceeding it and downsized to the mimimum valid value for number_2 if it was below the minumum value </td></tr>
-<tr><td colspan="2" align="center" style="color: red;"> any other </td><td> The value is transformed as if it becomes a string, then it is converted to the target type </td></tr>
+<tr><td colspan="2" align="center" style="color: red;"> any other </td><td> The value is transformed as if it becomes a string, then it is converted to the target type </td></tr></table>
 
 ##### Number bound reminder:
 | Type  | Lower limit                | Upper limit                |
