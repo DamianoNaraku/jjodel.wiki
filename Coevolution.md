@@ -1,6 +1,27 @@
 # Attributes
-When an attribute definition is changed (like changing type in M2) the values of instances of that attribute in M1 will change accordingly to comply with the new type.
+When a structural feature (attribute, reference, operation) definition is changed (like changing his type in M2) the values of his instances in M1 will change accordingly to comply with the new definition.
 
+## Upperbound
+The exceeding values are hidden without data loss, and completely unavailable until the upperbound is raised again.
+
+## Lowerbound
+The missing values are filled with [default values](https://github.com/DamianoNaraku/jjodel/wiki/Coevolution/_edit#default-values).
+
+## Operation Type conversion rules:
+Since operations cannot have instances, the model is unaffected.
+
+## Reference Type conversion rules:
+All values pointing to objects which conform to the new type, including subclasses, are kept. All the invalid values are "hidden" and unavailable without data loss until the reference type is changed back.
+
+## Advanced: How "no data loss" works:
+Every time a DValue object is asked for his value array (eg: `data.values`), it does not return his real persistent shape, but it will return a copy where all invalid values are omitted, and all missing values are inserted, while keeping the original persistent value array unchanged.
+In the background, the persistent value array is always exactly what the user last specified, and an item is deleted or inserted only if the user explicitly removes it.
+This way, when queried, the DValue will always respond with a cleaned and always valid projection of the original "dirty" value collection, which never loses the original user input.
+The only way to see the original shape of a value array is through `data.__raw.values`
+
+
+
+## Attribute Type conversion rules:
 ##### Type Legenda:
 
 | Type category | Primitive types        |
@@ -9,7 +30,6 @@ When an attribute definition is changed (like changing type in M2) the values of
 | decimal       | double, float          |
 | number        | integer, decimal       |
 
-##### Type conversion rules:
 <table>
   <tr><th> From</th>        <th>To</th>          </th><th> Operation </th></th>
   </tr>
